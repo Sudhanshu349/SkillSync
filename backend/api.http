@@ -1,0 +1,20 @@
+POST http://localhost:9000/register HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "yourUsername",
+    "password": "yourPassword",
+    "email": "you@example.com",
+    "name": "Your Name"
+}
+
+###
+
+
+POST http://localhost:9000/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "you@example.com",
+  "password": "yourPassword"
+}
